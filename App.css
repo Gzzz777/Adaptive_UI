@@ -1,0 +1,29 @@
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  /* Removed text-align: center to allow dashboard alignment */
+}
+
+.dashboard-wrapper {
+  padding: 2rem;
+  width: 100%;
+  max-width: 1800px; /* Increased limit for ultra-wide monitors */
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.card {
+  padding: 2em;
+}
+
+/* Ensure images/logos don't force centering if not needed */
+.logo {
+  height: 3em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
